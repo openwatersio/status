@@ -22,19 +22,19 @@
     "url": "https://slackwater.xyz",
     "icon": "https://icons.duckduckgo.com/ip3/slackwater.xyz.ico",
     "slug": "slackwater-xyz",
-    "status": "down",
-    "uptime": "100.00%",
-    "uptimeDay": "99.98%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "100.00%",
-    "time": 654,
-    "timeDay": 460,
-    "timeWeek": 529,
-    "timeMonth": 672,
-    "timeYear": 654,
+    "status": "up",
+    "uptime": "99.99%",
+    "uptimeDay": "99.66%",
+    "uptimeWeek": "99.95%",
+    "uptimeMonth": "99.99%",
+    "uptimeYear": "99.99%",
+    "time": 662,
+    "timeDay": 734,
+    "timeWeek": 589,
+    "timeMonth": 683,
+    "timeYear": 662,
     "dailyMinutesDown": {
-      "2026-12-01": 0
+      "2026-12-01": 5
     }
   },
   {
