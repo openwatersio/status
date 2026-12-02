@@ -40,20 +40,20 @@
     "url": "https://ais.openwaters.io/health",
     "icon": "https://icons.duckduckgo.com/ip3/ais.openwaters.io.ico",
     "slug": "ais-stream",
-    "status": "degraded",
+    "status": "up",
     "uptime": "99.95%",
-    "uptimeDay": "99.98%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.68%",
+    "uptimeWeek": "99.95%",
+    "uptimeMonth": "99.99%",
     "uptimeYear": "99.95%",
     "time": 527,
-    "timeDay": 1471,
-    "timeWeek": 693,
+    "timeDay": 1163,
+    "timeWeek": 677,
     "timeMonth": 546,
     "timeYear": 527,
     "dailyMinutesDown": {
       "2026-08-26": 69,
-      "2026-12-02": 0
+      "2026-12-02": 5
     }
   },
   {
