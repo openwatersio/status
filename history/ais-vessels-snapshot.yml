@@ -1,7 +1,7 @@
 url: https://ais.openwaters.io/v1/vessels?bbox=59,10,60,11
 status: up
 code: 200
-responseTime: 1202
-lastUpdated: 2026-12-13T09:49:35.207Z
+responseTime: 801
+lastUpdated: 2026-12-14T10:17:40.291Z
 startTime: 2026-08-22T17:52:30.028Z
 generator: Upptime <https://github.com/upptime/upptime>
