@@ -32,6 +32,13 @@ sites:
     slug: ais-vessels-snapshot
     url: https://ais.openwaters.io/v1/vessels?bbox=59,10,60,11
     maxResponseTime: 4000
+  - name: AIS · Vessel tracks
+    slug: ais-vessel-tracks
+    # A known official-source vessel keeps this a live positions-view read even when it has no recent points.
+    # This is route availability; source freshness and request-error bursts have separate Grafana alerts.
+    url: https://ais.openwaters.io/v1/vessels/257343400/track?limit=1
+    __dangerous__body_down_if_regex_missing: '"id"\s*:\s*257343400'
+    maxResponseTime: 4000
   - name: AIS · Vessel tiles
     slug: ais-vessel-tiles
     # a busy tile off Norway, so a tile that builds empty or slowly shows

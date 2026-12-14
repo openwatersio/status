@@ -20,4 +20,15 @@ class WorkflowSafetyTest < Minitest::Test
   def test_uptime_remains_scheduled_every_five_minutes
     assert_equal "*/5 * * * *", workflow("uptime").dig(true, "schedule", 0, "cron")
   end
+
+  def test_track_probe_reads_the_current_track_path
+    site = YAML.load_file(".upptimerc.yml").fetch("sites").find { |s| s["slug"] == "ais-vessel-tracks" }
+    refute_nil site
+    assert_equal "https://ais.openwaters.io/v1/vessels/257343400/track?limit=1", site.fetch("url")
+    pattern = Regexp.new(site.fetch("__dangerous__body_down_if_regex_missing"))
+    assert_match pattern, '"id":257343400'
+    assert_match pattern, '"id" : 257343400'
+    refute_match pattern, '"id":257343401'
+    refute_match pattern, '"points":1'
+  end
 end
